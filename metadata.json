@@ -1,0 +1,8 @@
+{
+  "name": "Yadira_MK Catálogo de Belleza",
+  "description": "Catálogo exclusivo de consultora de belleza Mary Kay por Yadira. Cosméticos de alta gama y asesoramiento personalizado.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
